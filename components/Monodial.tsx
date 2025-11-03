@@ -65,13 +65,13 @@ export function Monodial() {
         );
       })}
 
-      {/* 9 indentations between each hour number */}
-      {[...Array(120)].map((_, i) => {
-        // 12 hours * 10 divisions = 120 total positions
-        // Skip positions where hour markers are (every 10th position)
-        if (i % 10 === 0) return null;
+      {/* 11 indentations between each hour number */}
+      {[...Array(144)].map((_, i) => {
+        // 12 hours * 12 divisions = 144 total positions
+        // Skip positions where hour markers are (every 12th position)
+        if (i % 12 === 0) return null;
 
-        const angle = (i * 3) - 90; // 360 degrees / 120 positions = 3 degrees each
+        const angle = (i * 2.5) - 90; // 360 degrees / 144 positions = 2.5 degrees each
         const radius = 280;
         const markerLength = 12;
 
